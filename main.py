@@ -124,7 +124,7 @@ for aluno in range(alunosC):
     notaM = ( nota1+nota2+nota3 ) / 3
     notaM = round(notaM, 2)
 
-    resultado = "APROVADO" if notaM > 7 else "REPROADO" 
+    resultado = "APROVADO!!!" if notaM > 7 else "REPROVADO!!!" 
 
     aluno = {
         "nome" : nome,
